@@ -1262,6 +1262,7 @@ PRODUCT_PACKAGES += \
     dpmserviceapp \
     ims \
     qcrilmsgtunnel \
+    camerax-vendor-extensions \
     tcmclient \
     audiosphere \
     com.android.hotwordenrollment.common.util \
@@ -1336,3 +1337,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     system_ext_priv-app_ims_lib_arm64_libimscamera_jni_so \
     system_ext_priv-app_ims_lib_arm64_libimsmedia_jni_so
+
+PRODUCT_BOOT_JARS += \
+    camerax-vendor-extensions
