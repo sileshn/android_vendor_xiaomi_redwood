@@ -68,7 +68,7 @@ satZoomButton=0.6:1:2:5:10|0.6:1:2:5:6
 satZoomTime=1000|1000
 
 validateANRSettings=FALSE
-FPSForHALOutputBufferCombined=120
+FPSForHALOutputBufferCombined=1920
 enablePerRequestSync=FALSE
 
 #Set MaxZoom to 10 to disable ExtendedMaxZoom feature
