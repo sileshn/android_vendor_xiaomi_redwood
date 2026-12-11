@@ -666,6 +666,7 @@ PRODUCT_PACKAGES += \
     libresampler \
     libvideoNS \
     libasphere \
+    libhwdap \
     libxlog \
     adrenoutils_extra \
     android.hardware.secure_element@1.0-impl \
