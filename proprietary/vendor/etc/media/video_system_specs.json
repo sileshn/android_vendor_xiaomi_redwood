@@ -93,7 +93,6 @@
         },
         // list of codec plugin libraries to be loaded into codec registry
         "QC2CodecPlugins": [
-            "libqc2vppfilter.so"
         ],
 
         // List of HW codecs enabled for this target
