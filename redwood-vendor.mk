@@ -592,7 +592,6 @@ PRODUCT_PACKAGES += \
     libmdmdetect \
     libmmosal_vendor \
     libnetmgr \
-    libqcci_legacy \
     libqcmaputils \
     libqconfigclient \
     libqdi \
@@ -653,7 +652,6 @@ PRODUCT_PACKAGES += \
     libgcs \
     libhdmipassthru \
     liblistensoundmodel2 \
-    libmulawdec \
     libqc2vppfilter \
     libqcodec2_base \
     libqcodec2_basecodec \
@@ -935,7 +933,6 @@ PRODUCT_PACKAGES += \
     libkcl \
     libkernelmanager \
     libkeymasterdeviceutils \
-    libkeymasterprovision \
     libkeymasterutils \
     liblbs_core \
     libloadalgo_stub \
@@ -1030,7 +1027,6 @@ PRODUCT_PACKAGES += \
     libsdm-disp-vndapis \
     libsdmextension \
     libsdsprpc \
-    libsensorcal \
     libsensorslog \
     libsn100u_fw \
     libsnapdragoncolor-manager \
@@ -1079,8 +1075,6 @@ PRODUCT_PACKAGES += \
     libwqe \
     libwvhidl \
     libxtadapter \
-    libxtwifi_server_protocol \
-    libxtwifi_server_protocol_uri_v3 \
     ls_nq_client \
     libwvdrmengine \
     notadreno_utils \
@@ -1094,7 +1088,6 @@ PRODUCT_PACKAGES += \
     qtiwakelock \
     s53adreno_utils \
     se_nq_extn_client \
-    sensors.mius.proximity \
     sensors.ssc \
     sensors.touch.detect \
     v86adreno_utils \
@@ -1122,14 +1115,12 @@ PRODUCT_PACKAGES += \
     vendor.qti.gnss@2.0 \
     vendor.qti.gnss@2.1 \
     vendor.qti.gnss@3.0 \
-    vendor.qti.gnss@4.0-service \
     vendor.qti.gnss@4.0 \
     vendor.qti.hardware.alarm@1.0 \
     vendor.qti.hardware.bluetooth_sar@1.0 \
     vendor.qti.hardware.bluetooth_sar@1.1 \
     vendor.qti.hardware.cacert@1.0 \
     vendor.qti.hardware.camera.postproc@1.0-service-impl \
-    vendor.qti.hardware.cvp@1.0 \
     vendor.qti.hardware.data.cne.internal.api@1.0 \
     vendor.qti.hardware.data.cne.internal.constants@1.0 \
     vendor.qti.hardware.data.cne.internal.server@1.0 \
@@ -1172,7 +1163,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.radio.uim_remote_client@1.1 \
     vendor.qti.hardware.radio.uim_remote_client@1.2 \
     vendor.qti.hardware.radio.uim_remote_server@1.0 \
-    vendor.qti.hardware.slmadapter@1.0 \
     vendor.qti.hardware.soter@1.0 \
     vendor.qti.ims.callcapability@1.0 \
     vendor.qti.ims.callinfo@1.0 \
@@ -1197,7 +1187,6 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_capi_v2_aptX_CLHDAD_Speech_Decoder_so \
     vendor_lib_rfsa_adsp_capi_v2_dap_cpdp_so \
     vendor_lib_rfsa_adsp_hrtf5c_bin \
-    vendor_lib_rfsa_adsp_libQ6MSFR_manager_skel_so \
     vendor_lib_rfsa_adsp_libQnnHtpAltPrepSkel_so \
     vendor_lib_rfsa_adsp_libQnnHtpSkel_so \
     vendor_lib_rfsa_adsp_libVppAisQnnHtp_so \
@@ -1211,7 +1200,6 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_libcamera_nn_skel_so \
     vendor_lib_rfsa_adsp_libcvpdsp_2_1_so \
     vendor_lib_rfsa_adsp_libdspCV_skel_so \
-    vendor_lib_rfsa_adsp_libdsp_streamer_binning_so \
     vendor_lib_rfsa_adsp_libfastcvadsp_so \
     vendor_lib_rfsa_adsp_libfastcvdsp_skel_so \
     vendor_lib_rfsa_adsp_libhdr_skel_so \
@@ -1238,7 +1226,6 @@ PRODUCT_PACKAGES += \
     liblhdcv5 \
     liblhdcv5BT_enc \
     libmmosal \
-    libmmparser_lite \
     com.qualcomm.qti.dpm.api@1.0 \
     lib-imsvideocodec \
     lib-imsvt \
@@ -1311,7 +1298,6 @@ PRODUCT_PACKAGES += \
     init.qcom.sensors \
     init.qti.qcv \
     irsc_util \
-    loadalgo \
     loc_launcher \
     lowi-server \
     mi_thermald \
@@ -1327,7 +1313,6 @@ PRODUCT_PACKAGES += \
     power_off_alarm \
     qdcmss \
     qmipriod \
-    qrtr-lookup \
     qrtr-ns \
     qseecomd \
     qti \
