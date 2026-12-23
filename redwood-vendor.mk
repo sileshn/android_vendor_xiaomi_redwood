@@ -1083,6 +1083,7 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_capi_v2_aptX_CLHDAD_Speech_Decoder_so \
     vendor_lib_rfsa_adsp_capi_v2_dap_cpdp_so \
     vendor_lib_rfsa_adsp_hrtf5c_bin \
+    vendor_lib_rfsa_adsp_libQ6MSFR_manager_skel_so \
     vendor_lib_rfsa_adsp_libQnnHtpAltPrepSkel_so \
     vendor_lib_rfsa_adsp_libQnnHtpSkel_so \
     vendor_lib_rfsa_adsp_libadsp_jpege_skel_so \
